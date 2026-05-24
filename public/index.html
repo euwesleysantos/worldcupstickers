@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>980 stickers. Every nation. $9.99.</title>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Utmify -->
+  <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-subids async defer></script>
+
+  <!-- Meta Pixel -->
+  <script>
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+  (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init','187861364281265');fbq('track','PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=187861364281265&ev=PageView&noscript=1"/></noscript>
+
+  <style>
+    :root {
+      --ink:    #0f1923;
+      --paper:  #f8f4ee;
+      --gold:   #c9a84c;
+      --red:    #b91c1c;
+      --muted:  #6b7280;
+      --line:   #e2ddd6;
+    }
+
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      font-size: 18px;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* ─── TICKER ─── */
+    .ticker {
+      background: var(--ink);
+      color: var(--gold);
+      font-family: 'Anton', sans-serif;
+      font-size: 14px;
+      letter-spacing: 3px;
+      padding: 10px 0;
+      overflow: hidden;
+      white-space: nowrap;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .ticker-inner {
+      display: inline-block;
+      animation: ticker 28s linear infinite;
+    }
+    @keyframes ticker {
+      from { transform: translateX(100vw); }
+      to   { transform: translateX(-100%); }
+    }
+
+    /* ─── HERO ─── */
+    .hero {
+      padding: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 92vh;
+      border-bottom: 3px solid var(--ink);
+    }
+    .hero-left {
+      padding: 60px 48px 60px 56px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      border-right: 3px solid var(--ink);
+      position: relative;
+    }
+    .hero-left::before {
+      content: '26';
+      font-family: 'Anton', sans-serif;
+      font-size: 480px;
+      color: var(--ink);
+      opacity: 0.04;
+      position: absolute;
+      bottom: -60px;
+      left: -20px;
+      line-height: 1;
+      pointer-events: none;
+    }
+    .hero-eyebrow {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .hero-eyebrow::before {
+      content: '';
+      display: block;
+      width: 32px;
+      height: 2px;
+      background: var(--red);
+    }
+    h1 {
+      font-family: 'Anton', sans-serif;
+      font-size: clamp(64px, 7vw, 108px);
+      line-height: 0.92;
+      letter-spacing: -1px;
+      color: var(--ink);
+      margin-bottom: 28px;
+    }
+    h1 em {
+      font-style: normal;
+      color: var(--red);
+    }
+    .hero-body {
+      font-size: 19px;
+      line-height: 1.65;
+      color: #374151;
+      max-width: 52ch;
+      margin-bottom: 36px;
+    }
+    .hero-body strong { color: var(--ink); font-weight: 600; }
+
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+    .price-was {
+      font-size: 18px;
+      color: var(--muted);
+      text-decoration: line-through;
+    }
+    .price-is {
+      font-family: 'Anton', sans-serif;
+      font-size: 72px;
+      color: var(--ink);
+      line-height: 1;
+      letter-spacing: -2px;
+    }
+    .price-tag {
+      background: var(--red);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 5px 10px;
+      align-self: center;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background: var(--ink);
+      color: var(--paper);
+      font-family: 'Anton', sans-serif;
+      font-size: 20px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 20px 40px;
+      text-decoration: none;
+      border: 3px solid var(--ink);
+      transition: background 0.15s, color 0.15s;
+      cursor: pointer;
+    }
+    .cta-btn:hover {
+      background: var(--paper);
+      color: var(--ink);
+    }
+    .cta-btn.red {
+      background: var(--red);
+      border-color: var(--red);
+      color: #fff;
+    }
+    .cta-btn.red:hover {
+      background: #991b1b;
+      border-color: #991b1b;
+    }
+
+    .cta-note {
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .hero-right {
+      position: relative;
+      overflow: hidden;
+      background: var(--ink);
+      display: flex;
+      flex-direction: column;
+    }
+    .hero-album {
+      width: 100%;
+      height: 55%;
+      object-fit: cover;
+      object-position: center top;
+      border-bottom: 3px solid var(--gold);
+      display: block;
+    }
+    .hero-flags {
+      flex: 1;
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .flags-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+    .flags-wrap {
+      font-size: 22px;
+      line-height: 2;
+      letter-spacing: 3px;
+    }
+    .nations-stat {
+      margin-top: 12px;
+      font-family: 'Anton', sans-serif;
+      font-size: 13px;
+      letter-spacing: 2px;
+      color: var(--paper);
+      opacity: 0.7;
+    }
+
+    /* ─── SECTION BASE ─── */
+    .section {
+      padding: 80px 56px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .section-narrow {
+      padding: 80px 56px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .ruled { border-top: 3px solid var(--ink); }
+    .ruled-light { border-top: 1px solid var(--line); }
+
+    h2 {
+      font-family: 'Anton', sans-serif;
+      font-size: clamp(40px, 5vw, 72px);
+      line-height: 0.95;
+      letter-spacing: -1px;
+      margin-bottom: 24px;
+    }
+    h2 em { font-style: normal; color: var(--red); }
+
+    .overline {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .overline::before {
+      content: '';
+      width: 24px;
+      height: 2px;
+      background: var(--gold);
+      display: block;
+    }
+
+    /* ─── STICKER PREVIEW STRIP ─── */
+    .sticker-strip {
+      background: var(--ink);
+      border-top: 3px solid var(--gold);
+      border-bottom: 3px solid var(--gold);
+      overflow: hidden;
+    }
+    .sticker-strip-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+    .sticker-col {
+      position: relative;
+      overflow: hidden;
+      border-right: 2px solid var(--gold);
+    }
+    .sticker-col:last-child { border-right: none; }
+    .sticker-col img {
+      width: 100%;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+    .sticker-col:hover img { transform: scale(1.03); }
+    .sticker-col-label {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      background: linear-gradient(transparent, rgba(15,25,35,0.92));
+      padding: 30px 20px 16px;
+      font-family: 'Anton', sans-serif;
+      font-size: 18px;
+      letter-spacing: 2px;
+      color: var(--gold);
+    }
+
+    /* ─── INTEREST SECTION (story) ─── */
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      border: 3px solid var(--ink);
+    }
+    .story-left {
+      padding: 56px 48px;
+      border-right: 3px solid var(--ink);
+      position: relative;
+    }
+    .story-left::after {
+      content: '"';
+      font-family: 'Anton', sans-serif;
+      font-size: 300px;
+      color: var(--gold);
+      opacity: 0.12;
+      position: absolute;
+      top: -40px;
+      right: 20px;
+      line-height: 1;
+      pointer-events: none;
+    }
+    .story-right {
+      padding: 56px 48px;
+      background: var(--ink);
+      color: var(--paper);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .story-right h3 {
+      font-family: 'Anton', sans-serif;
+      font-size: 42px;
+      line-height: 1.0;
+      letter-spacing: -1px;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+    .story-right p { color: #d1c9bc; font-size: 17px; margin-bottom: 14px; }
+    .story-stat {
+      font-family: 'Anton', sans-serif;
+      font-size: 64px;
+      color: var(--paper);
+      line-height: 1;
+      letter-spacing: -2px;
+      margin-top: 24px;
+    }
+    .story-stat span {
+      display: block;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-top: 4px;
+    }
+
+    /* ─── WHAT YOU GET ─── */
+    .get-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border: 3px solid var(--ink);
+    }
+    .get-item {
+      padding: 36px 32px;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      position: relative;
+    }
+    .get-item:nth-child(even) { border-right: none; }
+    .get-item:nth-last-child(-n+2) { border-bottom: none; }
+    .get-num {
+      font-family: 'Anton', sans-serif;
+      font-size: 64px;
+      color: var(--ink);
+      opacity: 0.08;
+      line-height: 1;
+      position: absolute;
+      top: 16px;
+      right: 20px;
+    }
+    .get-item h3 {
+      font-family: 'Anton', sans-serif;
+      font-size: 24px;
+      letter-spacing: 0.5px;
+      margin-bottom: 10px;
+      color: var(--ink);
+    }
+    .get-item p { font-size: 16px; color: #4b5563; margin: 0; line-height: 1.6; }
+
+    /* ─── 48 NATIONS ─── */
+    .nations-bg {
+      background: var(--ink);
+    }
+    .nations-inner {
+      padding: 72px 56px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .nations-inner .overline { color: var(--gold); }
+    .nations-inner .overline::before { background: var(--gold); }
+    .nations-inner h2 { color: var(--paper); }
+    .nations-inner h2 em { color: var(--gold); }
+    .nations-table {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+      gap: 2px;
+      margin-top: 36px;
+    }
+    .nation-cell {
+      background: #1a2535;
+      padding: 14px 10px;
+      text-align: center;
+      transition: background 0.15s;
+    }
+    .nation-cell:hover { background: #243347; }
+    .nation-cell .f { font-size: 24px; display: block; margin-bottom: 5px; }
+    .nation-cell .n {
+      font-size: 12px;
+      font-weight: 600;
+      color: #94a3b8;
+      letter-spacing: 0.5px;
+      line-height: 1.3;
+    }
+    .nations-foot {
+      margin-top: 20px;
+      font-size: 13px;
+      color: var(--gold);
+      letter-spacing: 1px;
+      font-weight: 600;
+    }
+
+    /* ─── SOCIAL PROOF (screenshots) ─── */
+    .proof-bg { background: #f4f0e8; border-top: 3px solid var(--ink); }
+    .proof-inner {
+      padding: 72px 56px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .proof-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 3px;
+      margin-top: 36px;
+      border: 3px solid var(--ink);
+    }
+    .proof-cell {
+      overflow: hidden;
+      position: relative;
+      background: var(--ink);
+    }
+    .proof-cell img {
+      width: 100%;
+      display: block;
+      filter: grayscale(15%);
+      transition: filter 0.3s, transform 0.3s;
+    }
+    .proof-cell:hover img { filter: grayscale(0%); transform: scale(1.02); }
+    .proof-pull {
+      margin-top: 48px;
+      padding: 0 0 0 28px;
+      border-left: 4px solid var(--gold);
+      max-width: 680px;
+    }
+    .proof-pull blockquote {
+      font-size: clamp(22px, 3vw, 32px);
+      font-weight: 300;
+      line-height: 1.4;
+      color: var(--ink);
+      font-style: italic;
+      margin-bottom: 14px;
+    }
+    .proof-pull cite {
+      font-style: normal;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* ─── VALUE TABLE ─── */
+    .value-bg { background: var(--paper); }
+    .value-inner {
+      padding: 72px 56px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    table.value-tbl {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 32px 0;
+    }
+    .value-tbl tr { border-bottom: 1px solid var(--line); }
+    .value-tbl td {
+      padding: 16px 8px;
+      font-size: 17px;
+    }
+    .value-tbl td:last-child {
+      text-align: right;
+      font-weight: 600;
+      color: var(--muted);
+      font-family: 'DM Sans', sans-serif;
+    }
+    .value-tbl .total td {
+      border-top: 3px solid var(--ink);
+      border-bottom: none;
+      padding-top: 20px;
+      font-weight: 700;
+      font-size: 20px;
+      color: var(--ink);
+    }
+    .value-tbl .total td:last-child { color: var(--muted); font-size: 22px; }
+    .value-cta-block {
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+    .value-price-big {
+      font-family: 'Anton', sans-serif;
+      font-size: 96px;
+      color: var(--ink);
+      line-height: 1;
+      letter-spacing: -3px;
+    }
+    .value-price-note {
+      font-size: 14px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* ─── GUARANTEE ─── */
+    .guarantee-bg { background: var(--ink); }
+    .guarantee-inner {
+      padding: 72px 56px;
+      max-width: 800px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+    .guarantee-icon {
+      font-family: 'Anton', sans-serif;
+      font-size: 96px;
+      color: var(--gold);
+      line-height: 1;
+      text-align: center;
+    }
+    .guarantee-text h3 {
+      font-family: 'Anton', sans-serif;
+      font-size: 48px;
+      color: var(--paper);
+      letter-spacing: -1px;
+      margin-bottom: 16px;
+      line-height: 1;
+    }
+    .guarantee-text p { color: #9ca3af; font-size: 17px; line-height: 1.7; margin-bottom: 12px; }
+    .guarantee-text strong { color: var(--paper); }
+
+    /* ─── FAQ ─── */
+    .faq-bg { background: var(--paper); border-top: 3px solid var(--ink); }
+    .faq-inner {
+      padding: 72px 56px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .faq-item { border-bottom: 1px solid var(--line); }
+    .faq-q {
+      width: 100%; background: none; border: none;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 18px; font-weight: 600;
+      color: var(--ink); text-align: left;
+      padding: 22px 40px 22px 0;
+      cursor: pointer; position: relative;
+    }
+    .faq-q::after {
+      content: '+'; position: absolute; right: 0; top: 50%;
+      transform: translateY(-50%);
+      font-size: 28px; color: var(--red);
+      transition: transform 0.2s;
+    }
+    .faq-q.open::after { transform: translateY(-50%) rotate(45deg); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+    .faq-a.open { max-height: 200px; }
+    .faq-a p { padding: 0 0 20px; color: var(--muted); font-size: 16px; }
+
+    /* ─── FINAL CTA ─── */
+    .final-bg { background: var(--red); border-top: 3px solid var(--ink); }
+    .final-inner {
+      padding: 80px 56px;
+      max-width: 900px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 48px;
+      align-items: center;
+    }
+    .final-inner h2 {
+      color: #fff;
+      font-size: clamp(42px, 5vw, 80px);
+    }
+    .final-inner h2 em { color: var(--ink); }
+    .final-inner p { color: rgba(255,255,255,0.75); font-size: 17px; margin-top: 12px; max-width: 55ch; }
+    .final-cta-col { text-align: center; }
+    .final-price {
+      font-family: 'Anton', sans-serif;
+      font-size: 80px;
+      color: #fff;
+      line-height: 1;
+      letter-spacing: -2px;
+      margin-bottom: 16px;
+    }
+    .final-was {
+      font-size: 16px;
+      color: rgba(255,255,255,0.5);
+      text-decoration: line-through;
+      margin-bottom: 8px;
+    }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--ink);
+      border-top: 3px solid var(--gold);
+      padding: 32px 56px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    footer p { color: #4b5563; font-size: 13px; }
+    footer a { color: #4b5563; text-decoration: none; margin-left: 20px; }
+    footer a:hover { color: var(--gold); }
+    .footer-links { display: flex; }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 768px) {
+      .hero { grid-template-columns: 1fr; min-height: auto; }
+      .hero-left { padding: 40px 24px; border-right: none; border-bottom: 3px solid var(--ink); }
+      .hero-right { min-height: 300px; }
+      .hero-album { height: 240px; }
+      .story-grid { grid-template-columns: 1fr; }
+      .story-left { border-right: none; border-bottom: 3px solid var(--ink); }
+      .get-grid { grid-template-columns: 1fr; }
+      .get-item { border-right: none !important; border-bottom: 1px solid var(--line) !important; }
+      .get-item:last-child { border-bottom: none !important; }
+      .proof-grid { grid-template-columns: 1fr; }
+      .final-inner { grid-template-columns: 1fr; }
+      .guarantee-inner { grid-template-columns: 1fr; }
+      .nations-table { grid-template-columns: repeat(auto-fill, minmax(90px, 1fr)); }
+      .section, .section-narrow, .nations-inner, .proof-inner,
+      .value-inner, .guarantee-inner, .faq-inner, .final-inner { padding: 48px 24px; }
+      footer { padding: 24px; flex-direction: column; align-items: flex-start; }
+      .sticker-strip-inner { grid-template-columns: 1fr; }
+      .sticker-col { border-right: none; border-bottom: 2px solid var(--gold); }
+    }
+
+    /* ─── FADE IN ─── */
+    @keyframes fadeUp {
+      from { opacity:0; transform:translateY(16px); }
+      to   { opacity:1; transform:translateY(0); }
+    }
+    .hero-left > * { animation: fadeUp 0.5s ease both; }
+    .hero-left > *:nth-child(1) { animation-delay:.1s; }
+    .hero-left > *:nth-child(2) { animation-delay:.2s; }
+    .hero-left > *:nth-child(3) { animation-delay:.35s; }
+    .hero-left > *:nth-child(4) { animation-delay:.5s; }
+    .hero-left > *:nth-child(5) { animation-delay:.62s; }
+    .hero-left > *:nth-child(6) { animation-delay:.72s; }
+  </style>
+</head>
+<body>
+
+<!-- TICKER -->
+<div class="ticker">
+  <span class="ticker-inner">
+    &nbsp;&nbsp;&nbsp;⚽ WORLD CUP 2026 STARTS JUNE 11 &nbsp;·&nbsp;
+    48 NATIONS &nbsp;·&nbsp; 980 STICKERS &nbsp;·&nbsp; ONE PDF &nbsp;·&nbsp; $9.99 &nbsp;·&nbsp;
+    INSTANT DOWNLOAD &nbsp;·&nbsp; PRINT AT HOME &nbsp;·&nbsp;
+    ⚽ WORLD CUP 2026 STARTS JUNE 11 &nbsp;·&nbsp;
+    48 NATIONS &nbsp;·&nbsp; 980 STICKERS &nbsp;·&nbsp; ONE PDF &nbsp;·&nbsp; $9.99 &nbsp;·&nbsp;
+    INSTANT DOWNLOAD &nbsp;·&nbsp; PRINT AT HOME &nbsp;·&nbsp;
+    ⚽ WORLD CUP 2026 STARTS JUNE 11 &nbsp;·&nbsp;
+    48 NATIONS &nbsp;·&nbsp; 980 STICKERS &nbsp;·&nbsp; ONE PDF &nbsp;·&nbsp; $9.99
+  </span>
+</div>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-left">
+    <p class="hero-eyebrow">FIFA World Cup 2026 · Official Sticker Kit</p>
+    <h1>980<br>stickers.<br><em>Zero</em><br>packs.</h1>
+    <p class="hero-body">
+      Panini wants you to spend <strong>$300 chasing duplicates</strong>.<br>
+      We put every single sticker — all 48 nations, 980 players — in one PDF.<br>
+      Print it tonight. Start collecting tomorrow.
+    </p>
+    <div class="price-row">
+      <span class="price-was">$39.99</span>
+      <span class="price-is">$9.99</span>
+      <span class="price-tag">75% off</span>
+    </div>
+    <a href="https://pay.hotmart.com/U105978172T" class="cta-btn red">
+      Get the kit — PDF in 2 minutes
+    </a>
+    <p class="cta-note">Instant download &nbsp;·&nbsp; All 48 nations &nbsp;·&nbsp; 30-day guarantee</p>
+  </div>
+  <div class="hero-right">
+    <img class="hero-album" src="/images/album-cover.jpg" alt="FIFA World Cup 2026 Sticker Collection" />
+    <div class="hero-flags">
+      <p class="flags-label">All 48 nations included</p>
+      <div class="flags-wrap">🇺🇸🇲🇽🇨🇦🇧🇷🇦🇷🇩🇪🇫🇷🇵🇹🇯🇵🇰🇷🇬🇧🇳🇱🇪🇸🇧🇪🇺🇾🇨🇴🇦🇺🇲🇦🇳🇬🇷🇸🇭🇷🇵🇱🇨🇿🇦🇹🇹🇷🇺🇦🇸🇳🇨🇲🇨🇮🇬🇭🇪🇨🇵🇪🇭🇳🇨🇷🇵🇦🇸🇻🇯🇲🇸🇦🇮🇷🇶🇦🇸🇮🇸🇰🇦🇱🇨🇩</div>
+      <p class="nations-stat">48 nations · 980 stickers · 1 PDF</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── STICKER PREVIEW ── -->
+<div class="sticker-strip">
+  <div class="sticker-strip-inner">
+    <div class="sticker-col">
+      <img src="/images/stickers-brazil.jpg" alt="Brazil stickers" />
+      <div class="sticker-col-label">🇧🇷 Brazil — 18 players</div>
+    </div>
+    <div class="sticker-col">
+      <img src="/images/stickers-mexico.jpg" alt="Mexico stickers" />
+      <div class="sticker-col-label">🇲🇽 Mexico — 18 players</div>
+    </div>
+    <div class="sticker-col">
+      <img src="/images/stickers-france.jpg" alt="France stickers" />
+      <div class="sticker-col-label">🇫🇷 France — 18 players</div>
+    </div>
+  </div>
+</div>
+
+<!-- ── INTEREST / STORY ── -->
+<div class="ruled">
+  <div style="max-width:1100px; margin:0 auto; padding: 0 56px;">
+    <div class="story-grid" style="margin: 64px 0;">
+      <div class="story-left">
+        <p class="overline">The math they don't show you</p>
+        <h2>Panini<br>prints<br>money.<br><em>Yours.</em></h2>
+        <p style="margin-top:20px; font-size:18px; color:#374151; max-width:45ch; line-height:1.7;">
+          You buy a pack. Five stickers. Two duplicates. You buy another. Three duplicates and one you needed. That's not bad luck. That's the business model.
+        </p>
+        <p style="font-size:18px; color:#374151; max-width:45ch; line-height:1.7;">
+          The average collector spends <strong>$280–$340</strong> and still finishes with gaps. Mathematicians at Cambridge calculated the odds of completing 980 stickers without duplicates: <strong>you'd need 1,149 packs</strong>.
+        </p>
+        <p style="font-size:18px; color:#374151; max-width:45ch; line-height:1.7;">
+          We skipped the whole game. Every sticker. One file. Ten bucks.
+        </p>
+      </div>
+      <div class="story-right">
+        <h3>What $9.99<br>gets you.</h3>
+        <p>One PDF. Arrives in your inbox within 2 minutes of payment. Print at home or at any copy shop for a few dollars more.</p>
+        <p>980 stickers. All 48 nations. Every player on every roster. Party decorations, match tracker, prediction bracket, bingo cards. The full experience.</p>
+        <p>No packs. No duplicates. No waiting.</p>
+        <div style="display:flex; gap:40px; margin-top:8px; flex-wrap:wrap;">
+          <div>
+            <div class="story-stat">980<span>stickers total</span></div>
+          </div>
+          <div>
+            <div class="story-stat">48<span>nations</span></div>
+          </div>
+          <div>
+            <div class="story-stat">$0<span>in duplicates</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── WHAT YOU GET ── -->
+<div class="ruled">
+  <div class="section">
+    <p class="overline">Inside the kit</p>
+    <h2>Six things.<br>One <em>download.</em></h2>
+    <div class="get-grid" style="margin-top:36px;">
+      <div class="get-item">
+        <div class="get-num">01</div>
+        <h3>900+ Printable Stickers</h3>
+        <p>Full HD, every player from all 48 nations. Print on sticker paper, cut and collect. Identical quality to physical packs — without the $300 price tag.</p>
+      </div>
+      <div class="get-item">
+        <div class="get-num">02</div>
+        <h3>Match Schedule Wall Chart</h3>
+        <p>All 104 games, laid out like a newspaper sports page. Print it, hang it, fill it in as the tournament unfolds. Your wall becomes the scoreboard.</p>
+      </div>
+      <div class="get-item">
+        <div class="get-num">03</div>
+        <h3>Prediction Bracket</h3>
+        <p>Print one for everyone. Fill it out before the group stage closes. Settle the office debate, the family argument, the group chat war. Winner keeps bragging rights forever.</p>
+      </div>
+      <div class="get-item">
+        <div class="get-num">04</div>
+        <h3>Party Decoration Pack</h3>
+        <p>Flags for all 48 nations, banners, table cards, a watch party sign. Your living room shouldn't look like a Tuesday night — it should look like a final.</p>
+      </div>
+      <div class="get-item">
+        <div class="get-num">05</div>
+        <h3>World Cup Bingo (5 Cards)</h3>
+        <p>Red card. Penalty shootout. Hat trick. Five different cards so nobody's playing the same game. Works for kids and adults. Tested on both.</p>
+      </div>
+      <div class="get-item">
+        <div class="get-num">06</div>
+        <h3>48-Nation Trivia Cards</h3>
+        <p>One card per country. Key players, World Cup history, fun facts. Read them before kickoff. You'll know more than the commentator. Almost.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── 48 NATIONS ── -->
+<div class="nations-bg ruled">
+  <div class="nations-inner">
+    <p class="overline">Complete coverage</p>
+    <h2>Every nation.<br><em>Zero missing.</em></h2>
+    <div class="nations-table">
+      <div class="nation-cell"><span class="f">🇺🇸</span><span class="n">USA</span></div>
+      <div class="nation-cell"><span class="f">🇲🇽</span><span class="n">Mexico</span></div>
+      <div class="nation-cell"><span class="f">🇨🇦</span><span class="n">Canada</span></div>
+      <div class="nation-cell"><span class="f">🇧🇷</span><span class="n">Brazil</span></div>
+      <div class="nation-cell"><span class="f">🇦🇷</span><span class="n">Argentina</span></div>
+      <div class="nation-cell"><span class="f">🇫🇷</span><span class="n">France</span></div>
+      <div class="nation-cell"><span class="f">🇩🇪</span><span class="n">Germany</span></div>
+      <div class="nation-cell"><span class="f">🇵🇹</span><span class="n">Portugal</span></div>
+      <div class="nation-cell"><span class="f">🇯🇵</span><span class="n">Japan</span></div>
+      <div class="nation-cell"><span class="f">🇰🇷</span><span class="n">S. Korea</span></div>
+      <div class="nation-cell"><span class="f">🇬🇧</span><span class="n">England</span></div>
+      <div class="nation-cell"><span class="f">🇳🇱</span><span class="n">Netherlands</span></div>
+      <div class="nation-cell"><span class="f">🇪🇸</span><span class="n">Spain</span></div>
+      <div class="nation-cell"><span class="f">🇧🇪</span><span class="n">Belgium</span></div>
+      <div class="nation-cell"><span class="f">🇺🇾</span><span class="n">Uruguay</span></div>
+      <div class="nation-cell"><span class="f">🇨🇴</span><span class="n">Colombia</span></div>
+      <div class="nation-cell"><span class="f">🇨🇱</span><span class="n">Chile</span></div>
+      <div class="nation-cell"><span class="f">🇦🇺</span><span class="n">Australia</span></div>
+      <div class="nation-cell"><span class="f">🇸🇳</span><span class="n">Senegal</span></div>
+      <div class="nation-cell"><span class="f">🇲🇦</span><span class="n">Morocco</span></div>
+      <div class="nation-cell"><span class="f">🇳🇬</span><span class="n">Nigeria</span></div>
+      <div class="nation-cell"><span class="f">🇷🇸</span><span class="n">Serbia</span></div>
+      <div class="nation-cell"><span class="f">🇭🇷</span><span class="n">Croatia</span></div>
+      <div class="nation-cell"><span class="f">🇵🇱</span><span class="n">Poland</span></div>
+      <div class="nation-cell"><span class="f">🇨🇿</span><span class="n">Czechia</span></div>
+      <div class="nation-cell"><span class="f">🇦🇹</span><span class="n">Austria</span></div>
+      <div class="nation-cell"><span class="f">🇹🇷</span><span class="n">Turkey</span></div>
+      <div class="nation-cell"><span class="f">🇺🇦</span><span class="n">Ukraine</span></div>
+      <div class="nation-cell"><span class="f">🇬🇷</span><span class="n">Greece</span></div>
+      <div class="nation-cell"><span class="f">🇸🇦</span><span class="n">Saudi Arabia</span></div>
+      <div class="nation-cell"><span class="f">🇮🇷</span><span class="n">Iran</span></div>
+      <div class="nation-cell"><span class="f">🇶🇦</span><span class="n">Qatar</span></div>
+      <div class="nation-cell"><span class="f">🇨🇲</span><span class="n">Cameroon</span></div>
+      <div class="nation-cell"><span class="f">🇨🇮</span><span class="n">Ivory Coast</span></div>
+      <div class="nation-cell"><span class="f">🇬🇭</span><span class="n">Ghana</span></div>
+      <div class="nation-cell"><span class="f">🇨🇩</span><span class="n">DR Congo</span></div>
+      <div class="nation-cell"><span class="f">🇪🇨</span><span class="n">Ecuador</span></div>
+      <div class="nation-cell"><span class="f">🇵🇪</span><span class="n">Peru</span></div>
+      <div class="nation-cell"><span class="f">🇭🇳</span><span class="n">Honduras</span></div>
+      <div class="nation-cell"><span class="f">🇨🇷</span><span class="n">Costa Rica</span></div>
+      <div class="nation-cell"><span class="f">🇵🇦</span><span class="n">Panama</span></div>
+      <div class="nation-cell"><span class="f">🇸🇻</span><span class="n">El Salvador</span></div>
+      <div class="nation-cell"><span class="f">🇯🇲</span><span class="n">Jamaica</span></div>
+      <div class="nation-cell"><span class="f">🇸🇮</span><span class="n">Slovenia</span></div>
+      <div class="nation-cell"><span class="f">🇸🇰</span><span class="n">Slovakia</span></div>
+      <div class="nation-cell"><span class="f">🇦🇱</span><span class="n">Albania</span></div>
+      <div class="nation-cell"><span class="f">🇨🇺</span><span class="n">Cuba</span></div>
+      <div class="nation-cell"><span class="f">🇭🇹</span><span class="n">Haiti</span></div>
+    </div>
+    <p class="nations-foot">48 nations confirmed · Every player on every roster · Updated for 2026</p>
+  </div>
+</div>
+
+<!-- ── SOCIAL PROOF ── -->
+<div class="proof-bg">
+  <div class="proof-inner">
+    <p class="overline">Real buyers, real reactions</p>
+    <h2>They printed.<br>They <em>loved</em> it.</h2>
+    <div class="proof-grid">
+      <div class="proof-cell">
+        <img src="/images/review-1.jpg" alt="Customer WhatsApp — quality beyond normal" />
+      </div>
+      <div class="proof-cell">
+        <img src="/images/review-2.jpg" alt="Customer DM — very satisfied" />
+      </div>
+      <div class="proof-cell">
+        <img src="/images/review-3.jpg" alt="Customer WhatsApp — Perfectttttt" />
+      </div>
+    </div>
+    <div class="proof-pull">
+      <blockquote>"Quality beyond normal. I'm going to have a graphic shop print it here that makes it identical to the original."</blockquote>
+      <cite>Verified buyer, Argentina — WhatsApp review</cite>
+    </div>
+  </div>
+</div>
+
+<!-- ── VALUE STACK ── -->
+<div class="value-bg ruled" id="offer">
+  <div class="value-inner">
+    <p class="overline">What's in the box</p>
+    <h2>The full<br><em>stack.</em></h2>
+    <table class="value-tbl">
+      <tr><td>900+ HD Printable Stickers — All 48 Nations</td><td>$19.99</td></tr>
+      <tr><td>Full Match Schedule &amp; Wall Chart</td><td>$7.99</td></tr>
+      <tr><td>Prediction Bracket Sheet</td><td>$4.99</td></tr>
+      <tr><td>Party Decoration Pack — Flags for 48 Nations</td><td>$9.99</td></tr>
+      <tr><td>World Cup Bingo — 5 Unique Cards</td><td>$5.99</td></tr>
+      <tr><td>48-Nation Trivia Cards</td><td>$6.99</td></tr>
+      <tr class="total"><td>Total real value</td><td>$55.94</td></tr>
+    </table>
+    <div class="value-cta-block">
+      <div>
+        <div class="value-price-big">$9.99</div>
+        <div class="value-price-note">One-time. No subscription. Yours forever.</div>
+      </div>
+      <div>
+        <a href="https://pay.hotmart.com/U105978172T" class="cta-btn red">
+          Get the PDF — starts in 2 min
+        </a>
+        <p style="font-size:13px; color:var(--muted); margin-top:10px;">
+          Instant download &nbsp;·&nbsp; Works on any device &nbsp;·&nbsp; Print anywhere
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── GUARANTEE ── -->
+<div class="guarantee-bg ruled">
+  <div class="guarantee-inner">
+    <div class="guarantee-icon">30</div>
+    <div class="guarantee-text">
+      <h3>Day<br>guarantee.</h3>
+      <p>Download it. Print it. If you don't love it — email us within 30 days.</p>
+      <p><strong>Full refund. No questions. You keep the files.</strong></p>
+      <p>We've sold thousands of kits. We can count the refund requests on one hand.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── FAQ ── -->
+<div class="faq-bg">
+  <div class="faq-inner">
+    <p class="overline">Quick questions</p>
+    <h2>Before you<br><em>ask.</em></h2>
+    <div class="faq-item">
+      <button class="faq-q">How do I get it?</button>
+      <div class="faq-a"><p>Pay. Get an email. Click the link. Download the PDF. The whole thing takes under 2 minutes. No account needed, no app to install.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">Are all 48 nations really included?</button>
+      <div class="faq-a"><p>Every single one. USA, Mexico, Canada, Brazil, Argentina, England, France, Germany, Portugal, Japan and all 38 others. If they're at the 2026 World Cup, they're in the kit.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">What paper do I print on?</button>
+      <div class="faq-a"><p>Sticker paper from Walmart or Staples (around $10 for a pack) for the player stickers. Regular paper for the wall chart, bracket, bingo and decorations. Total print cost: under $15.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">Can I print more than one copy?</button>
+      <div class="faq-a"><p>Yes. The file is yours. Print as many copies as you want — for your kids, your watch party, your office pool. No limits, ever.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">Does it work on my phone?</button>
+      <div class="faq-a"><p>It's a PDF. Opens on everything — iPhone, Android, iPad, laptop, desktop. Preview every page before you print.</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── FINAL CTA ── -->
+<div class="final-bg">
+  <div class="final-inner">
+    <div>
+      <h2>June 11<br>is <em>18 days</em><br>away.</h2>
+      <p>104 games. 48 nations. The biggest World Cup in history — on American soil. You either experience it fully or you watch it on your phone like everyone else.</p>
+    </div>
+    <div class="final-cta-col">
+      <div class="final-was">was $39.99</div>
+      <div class="final-price">$9.99</div>
+      <a href="https://pay.hotmart.com/U105978172T" class="cta-btn" style="background:#fff; color:var(--red); border-color:#fff; width:100%; text-align:center;">
+        Get the kit now
+      </a>
+      <p style="font-size:13px; color:rgba(255,255,255,0.5); margin-top:12px;">
+        PDF in 2 minutes &nbsp;·&nbsp; 30-day guarantee
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <p style="color:#4b5563;">© 2026 World Cup Fan Kit &nbsp;·&nbsp; Digital product — PDF only, nothing physical shipped &nbsp;·&nbsp; Not affiliated with FIFA or Panini</p>
+  <div class="footer-links">
+    <a href="#">Privacy</a>
+    <a href="#">Terms</a>
+    <a href="#">Contact</a>
+  </div>
+</footer>
+
+<script>
+// FAQ
+document.querySelectorAll('.faq-q').forEach(function(btn) {
+  btn.addEventListener('click', function() {
+    var ans = btn.nextElementSibling;
+    var open = ans.classList.contains('open');
+    document.querySelectorAll('.faq-a.open').forEach(function(a) { a.classList.remove('open'); });
+    document.querySelectorAll('.faq-q.open').forEach(function(b) { b.classList.remove('open'); });
+    if (!open) { ans.classList.add('open'); btn.classList.add('open'); }
+  });
+});
+// Meta Pixel CTA
+document.querySelectorAll('.cta-btn').forEach(function(btn) {
+  btn.addEventListener('click', function() {
+    if (typeof fbq !== 'undefined') fbq('track', 'InitiateCheckout');
+  });
+});
+</script>
+
+</body>
+</html>
